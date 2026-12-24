@@ -1,0 +1,390 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f1ed;
+    color: #493326;
+}
+
+.account-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* HEADER PROFIL */
+.profile-header {
+    background: linear-gradient(135deg, #a65e32, #e99a55);
+    border-radius: 18px;
+    padding: 30px;
+    color: white;
+    box-shadow: 0 5px 18px rgba(0,0,0,.12);
+}
+
+.profile-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.profile-top h2 {
+    font-size: 24px;
+}
+
+.profile-top a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    background: #fff3e6;
+    color: #8b512e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.profile-detail {
+    flex: 1;
+}
+
+.profile-detail h3 {
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.profile-detail p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.member-label {
+    display: inline-block;
+    background: rgba(255,255,255,.2);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.logout-btn {
+    background: white;
+    color: #8b512e;
+    padding: 11px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* TAB */
+.account-tabs {
+    display: flex;
+    background: white;
+    margin-top: 22px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tab {
+    flex: 1;
+    text-align: center;
+    padding: 17px;
+    text-decoration: none;
+    color: #76543e;
+    font-weight: 600;
+}
+
+.tab.active {
+    color: #a65e32;
+    border-bottom: 3px solid #a65e32;
+}
+
+/* SECTION */
+.account-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.04);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.section-heading h3 {
+    font-size: 19px;
+}
+
+.section-heading span {
+    font-size: 13px;
+    color: #999;
+}
+
+/* PESANAN */
+.order-menu,
+.service-menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.order-item,
+.service-item {
+    text-align: center;
+    text-decoration: none;
+    color: #493326;
+    padding: 15px 5px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.order-item:hover,
+.service-item:hover {
+    background: #fff5ed;
+    transform: translateY(-3px);
+}
+
+.order-icon,
+.service-icon {
+    font-size: 27px;
+    color: #a65e32;
+    margin-bottom: 12px;
+}
+
+.order-item p,
+.service-item p {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* MEMBER */
+.member-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff0df;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.member-icon {
+    font-size: 35px;
+    color: #b77832;
+}
+
+.member-info h3 {
+    margin-bottom: 8px;
+}
+
+.member-info p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* VIDEO */
+.empty-video {
+    text-align: center;
+    padding: 35px;
+    color: #999;
+}
+
+.empty-video i {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.account-footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    color: #999;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .account-container {
+        padding: 0 12px;
+        margin: 15px auto;
+    }
+
+    .profile-header {
+        padding: 22px;
+    }
+
+    .profile-detail h3 {
+        font-size: 18px;
+    }
+
+    .order-menu,
+    .service-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .logout-btn {
+        margin-top: 10px;
+    }
+}
+
+
+/* RIWAYAT PESANAN DAN RESERVASI */
+.history-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 22px;
+    margin-top: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    color: #593a29;
+}
+
+.history-header strong {
+    font-size: 16px;
+}
+
+.history-status {
+    background: #f8eee5;
+    color: #9b623b;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.history-card > p {
+    color: #888;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.history-detail {
+    margin-top: 15px;
+    color: #555;
+}
+
+.history-product {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f1f1;
+    font-size: 14px;
+}
+
+.history-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.history-total strong {
+    color: #a66536;
+    font-size: 18px;
+}
+
+.history-payment {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #777;
+}
+
+.reservation-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.reservation-info p {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+}
+
+.reservation-info i {
+    color: #a66536;
+    width: 22px;
+}
+
+.history-empty {
+    text-align: center;
+    padding: 35px 15px;
+    background: #fff;
+    border-radius: 14px;
+    margin-top: 18px;
+    color: #888;
+}
+
+.history-empty i {
+    font-size: 35px;
+    color: #a66536;
+    margin-bottom: 12px;
+}
+
+.history-empty a {
+    display: inline-block;
+    margin-top: 10px;
+    background: #805438;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .reservation-info {
+        grid-template-columns: 1fr;
+    }
+
+    .history-card {
+        padding: 16px;
+    }
+
+    .history-total strong {
+        font-size: 15px;
+    }
+}
+
